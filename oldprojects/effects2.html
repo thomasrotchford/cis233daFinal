@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="thomasrotchford">
+    <meta name="description" content="thomasrotchford">
+    <meta name="keywords" content="CSS, filters">
+
+    <title>Graphic Effects Cheatsheet</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <section class="site-navigation">
+        <nav aria-label="Site Navigation">
+            <a href="index.html">
+                <span class="material-icons" aria-hidden="true">home</span>
+                Home
+            </a>
+
+            <a href="graphical-cheatsheet.html">
+                <span class="material-icons" aria-hidden="true">assignment</span>
+                Cheatsheet
+            </a>
+
+            <a href="https://github.com/thomasrotchford/CIS233DA-lesson8">
+                <span class="material-icons" aria-hidden="true">code</span>
+                Practce Activities
+            </a>
+        </nav>
+    </section>
+
+    <header>
+        <h1>Lesson 8 Project</h1>
+
+        <div class="student-info">
+            <p>Name: Thomas Rotchford</p>
+            <p>GitHub Username: thomasrotchford</p>
+            <p>Date: 11/10/26</p>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h1>Graphic Effects</h1>
+
+            <table>
+                <caption>
+                    CSS proprties and their possble values.
+                    All properties also accept CSS-wide values:
+                    inherit, initial, unset, revert, revert-layer.
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Property</th>
+                        <th scope="col">Potentail Values</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>filter</td>
+                        <td>
+                            none, blur(), brightness(),
+                            contrast(), drop-shadow(),
+                            grayscale(), hue-rotate(),
+                            invert(), opacity(), saturate(),
+                            sepia(), url()
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mix-blend-mode</td>
+                        <td>
+                            normal, multiply, screen, overlay,
+                            darken, lighten, color-dodge,
+                            color-burn, hard-light, soft-light,
+                            difference, exclusion, hue,
+                            saturation, color, luminosity,
+                            plus-lighter, plus-darker
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>background-blend-mode</td>
+                        <td>
+                            normal, multiply, screen, overlay,
+                            darken, lighten, color-dodge,
+                            color-burn, hard-light, soft-light,
+                            difference, exclusion, hue,
+                            saturation, color, luminosity,
+                            plus-lighter, plus-darker
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>isolation</td>
+                        <td>
+                            auto, isolate
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>clip-path</td>
+                        <td>
+                            none, url(), inset(), circle(),
+                            ellipse(), polygon(), path(),
+                            shape(), rect(), xywh(),
+                            margin-box, border-box,
+                            padding-box, content-box,
+                            fill-box, stroke-box, view-box
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>clip</td>
+                        <td>
+                            auto, rect(top, right, bottom, left)
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>clip-rule</td>
+                        <td>
+                            nonzero, evenodd
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask</td>
+                        <td>
+                            none, url(), image values,
+                            alpha, luminance, match-source,
+                            position / size, repeat values,
+                            geometry-box values, no-clip,
+                            add, subtract, intersect, exclude.
+                            Multiple mask layers are allowed.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-image</td>
+                        <td>
+                            none, url(), image(),
+                            image-set(), linear-gradient(),
+                            radial-gradient(), conic-gradient(),
+                            repeating-linear-gradient(),
+                            repeating-radial-gradient(),
+                            repeating-conic-gradient(),
+                            other CSS image values
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-mode</td>
+                        <td>
+                            alpha, luminance, match-source
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-size</td>
+                        <td>
+                            auto, cover, contain,
+                            length, percentage,
+                            length length,
+                            percentage percentage,
+                            length percentage,
+                            percentage length
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-repeat</td>
+                        <td>
+                            repeat, repeat-x, repeat-y,
+                            repeat-block, repeat-inline,
+                            space, round, no-repeat,
+                            one or two repetition values
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-position</td>
+                        <td>
+                            left, center, right, top, bottom,
+                            length, percentage,
+                            combinations of horizontal and
+                            vertical positions and offsets
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-clip</td>
+                        <td>
+                            border-box, padding-box,
+                            content-box, fill-box,
+                            stroke-box, view-box, no-clip
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-origin</td>
+                        <td>
+                            border-box, padding-box,
+                            content-box, fill-box,
+                            stroke-box, view-box
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-composite</td>
+                        <td>
+                            add, subtract, intersect, exclude
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-type</td>
+                        <td>
+                            luminance, alpha
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>mask-border</td>
+                        <td>
+                            none, image source, slice values,
+                            width values, outset values,
+                            stretch, repeat, round, space,
+                            alpha, luminance
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>    
+<section>
+    <h2>Media Elements</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th scope="col">Media Category</th>
+                <th scope="col">HTML Elements</th>
+                <th scope="col">Atributes</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Figures</td>
+                <td>
+                    &lt;figure&gt;<br>
+                    &lt;figcaption&gt;<br>
+                    &lt;img&gt;
+                </td>
+                <td>
+                    figure: class, id<br>
+                    figcaption: class, id<br>
+                    img: src, alt, width, height,
+                    loading, title
+                </td>
+            </tr>
+
+            <tr>
+                <td>Pictures</td>
+                <td>
+                    &lt;picture&gt;<br>
+                    &lt;source&gt;<br>
+                    &lt;img&gt;
+                </td>
+                <td>
+                    picture: class, id<br>
+                    source: srcset, media, type, sizes<br>
+                    img: src, alt, width, height,
+                    srcset, sizes
+                </td>
+            </tr>
+
+            <tr>
+                <td>Audio</td>
+                <td>
+                    &lt;audio&gt;<br>
+                    &lt;source&gt;<br>
+                    &lt;track&gt;
+                </td>
+                <td>
+                    audio: src, controls, autoplay,
+                    loop, muted, preload<br>
+                    source: src, type<br>
+                    track: src, kind, srclang,
+                    label, default
+                </td>
+            </tr>
+
+            <tr>
+                <td>Video</td>
+                <td>
+                    &lt;video&gt;<br>
+                    &lt;source&gt;<br>
+                    &lt;track&gt;
+                </td>
+                <td>
+                    video: src, controls, autoplay,
+                    loop, muted, poster, width,
+                    height, preload, playsinline<br>
+                    source: src, type, media<br>
+                    track: src, kind, srclang,
+                    label, default
+                </td>
+            </tr>
+
+            <tr>
+                <td>Canvas</td>
+                <td>
+                    &lt;canvas&gt;
+                </td>
+                <td>
+                    canvas: id, width, height,
+                    class
+                </td>
+            </tr>
+
+            <tr>
+                <td>Other Digital Media</td>
+                <td>
+                    &lt;iframe&gt;<br>
+                    &lt;embed&gt;<br>
+                    &lt;object&gt;<br>
+                    &lt;param&gt;
+                </td>
+                <td>
+                    iframe: src, title, width,
+                    height, loading, allow,
+                    allowfullscreen<br>
+                    embed: src, type, width, height<br>
+                    object: data, type, width, height,
+                    name<br>
+                    param: name, value (deprecated)
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+    </main>
+
+</body>
+</html>
+

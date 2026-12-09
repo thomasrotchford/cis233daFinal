@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Thomas Rotchford">
+    <meta name="description" content="Lesson 7 CSS transformation cheatsheet">
+    <meta name="keywords" content="Lesson 7, cheatsheet">
+    <link rel="stylesheet" href="css/lsn7-styles.css">
+    <title>Lesson 7 Transformation Cheatsheet</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Lesson 7 Project</h1>
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                    <ul>
+                        <li><a href="index.html#what-i-learned">My Reflections</a></li>
+                        <li><a href="index.html#looking-ahead">My Next Steps</a></li>
+                    </ul>
+                </li>
+
+                <li class="active">
+                    <a href="transformations-cheatsheet.html" aria-current="page">Cheatsheet</a>
+                    <ul>
+                        <li><a href="transformations-cheatsheet.html#terminology">Terminology</a></li>
+                        <li><a href="transformations-cheatsheet.html#transform-properties">Transform Properties</a></li>
+                        <li><a href="transformations-cheatsheet.html#transition-properties">Transition Properties</a></li>
+                        <li><a href="transformations-cheatsheet.html#animation-properties">Animation Properties</a></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="https://github.com/thomasrotchford/CIS233DA-lesson7">Practice Activities</a>
+                </li>
+            </ul>
+        </nav>
+
+        <p>Name: Thomas</p>
+        <p>GitHub Username: thomasrotchford</p>
+        <p>Date: November 7, 2026</p>
+    </header>
+
+    <main class="cheatsheet">
+
+        <section>
+            <h2 id="terminology">Terminology</h2>
+
+            <dl>
+                <dt>Animations</dt>
+                <dd>Make elements move or change over time.</dd>
+
+                <dt>Keyframes</dt>
+                <dd>Set the steps of an animation.</dd>
+
+                <dt>Transforms</dt>
+                <dd>Change an element's size, position, or angle.</dd>
+
+                <dt>Transitions</dt>
+                <dd>Make changes happen smoothly.</dd>
+
+                <dt>Easing</dt>
+                <dd>Controls how movement speeds up or slows down.</dd>
+
+                <dt>Rotation</dt>
+                <dd>Turns an element around a point.</dd>
+
+                <dt>Scale</dt>
+                <dd>Makes an element bigger or smaller.</dd>
+
+                <dt>Skew</dt>
+                <dd>Slants an element.</dd>
+
+                <dt>Delay</dt>
+                <dd>Sets how long to wait before starting.</dd>
+
+                <dt>Transition Timing</dt>
+                <dd>Controls how speed changes during a transition.</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2 id="transform-properties">Transform Properties</h2>
+
+            <div class="example-code-card">
+                <h3>Translate()</h3>
+                <p>Moves an element in two directions.</p>
+                <pre><code>.box {
+    transform: translate(20px, 10px);
+}</code></pre>
+                <div class="preview translate-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>TranslateX()</h3>
+                <p>Moves an element left or right.</p>
+                <pre><code>.box {
+    transform: translateX(20px);
+}</code></pre>
+                <div class="preview translate-x-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>TranslateY()</h3>
+                <p>Moves an element up or down.</p>
+                <pre><code>.box {
+    transform: translateY(20px);
+}</code></pre>
+                <div class="preview translate-y-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>Rotate()</h3>
+                <p>Turns an element.</p>
+                <pre><code>.box {
+    transform: rotate(45deg);
+}</code></pre>
+                <div class="preview rotate-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>Scale()</h3>
+                <p>Makes an element bigger or smaller.</p>
+                <pre><code>.box {
+    transform: scale(1.5);
+}</code></pre>
+                <div class="preview scale-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>Skew()</h3>
+                <p>Slants an element.</p>
+                <pre><code>.box {
+    transform: skew(20deg);
+}</code></pre>
+                <div class="preview skew-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 id="transition-properties">Transition Properties</h2>
+
+            <div class="example-code-card">
+                <h3>transition-property</h3>
+                <p>Chooses what changes.</p>
+                <pre><code>.box {
+    transition-property: background-color;
+    transition-duration: 1s;
+}
+
+.box:hover {
+    background-color: yellow;
+}</code></pre>
+                <div class="preview property-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>transition-duration</h3>
+                <p>Sets how long a change takes.</p>
+                <pre><code>.box {
+    transition: transform 2s;
+}
+
+.box:hover {
+    transform: translateX(20px);
+}</code></pre>
+                <div class="preview duration-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>transition-timing-function</h3>
+                <p>Controls the speed of a change.</p>
+                <pre><code>.box {
+    transition: transform 2s;
+    transition-timing-function: ease;
+}
+
+.box:hover {
+    transform: translateX(20px);
+}</code></pre>
+                <div class="preview timing-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>transition-delay</h3>
+                <p>Waits before a change starts.</p>
+                <pre><code>.box {
+    transition: transform 2s;
+    transition-delay: 1s;
+}
+
+.box:hover {
+    transform: translateX(20px);
+}</code></pre>
+                <div class="preview delay-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 id="animation-properties">Animation Properties</h2>
+
+            <div class="example-code-card">
+                <h3>@keyframes</h3>
+                <p>Sets the steps of an animation.</p>
+                <pre><code>@keyframes move {
+    from { transform: translateX(0); }
+    to { transform: translateX(20px); }
+}
+
+.box {
+    animation: move 2s infinite alternate;
+}</code></pre>
+                <div class="preview keyframes-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>From and To</h3>
+                <p>Sets the start and end.</p>
+                <pre><code>@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.box {
+    animation: fade 2s infinite alternate;
+}</code></pre>
+                <div class="preview from-to-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>Percentages</h3>
+                <p>Sets steps using percentages.</p>
+                <pre><code>@keyframes grow {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.5); }
+    100% { transform: scale(1); }
+}
+
+.box {
+    animation: grow 2s infinite;
+}</code></pre>
+                <div class="preview percent-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>animation-name</h3>
+                <p>Chooses an animation.</p>
+                <pre><code>.box {
+    animation-name: fade;
+    animation-duration: 2s;
+}</code></pre>
+                <div class="preview name-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>animation-duration</h3>
+                <p>Sets how long it takes.</p>
+                <pre><code>.box {
+    animation-name: fade;
+    animation-duration: 3s;
+}</code></pre>
+                <div class="preview animation-duration-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>animation-timing-function</h3>
+                <p>Controls animation speed.</p>
+                <pre><code>.box {
+    animation: fade 2s;
+    animation-timing-function: ease;
+}</code></pre>
+                <div class="preview animation-timing-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>animation-delay</h3>
+                <p>Waits before starting.</p>
+                <pre><code>.box {
+    animation: fade 2s;
+    animation-delay: 1s;
+}</code></pre>
+                <div class="preview animation-delay-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>animation-iteration-count</h3>
+                <p>Sets how many times it repeats.</p>
+                <pre><code>.box {
+    animation: fade 2s;
+    animation-iteration-count: 3;
+}</code></pre>
+                <div class="preview iteration-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>animation-direction</h3>
+                <p>Sets which way it plays.</p>
+                <pre><code>.box {
+    animation: fade 2s infinite;
+    animation-direction: alternate;
+}</code></pre>
+                <div class="preview direction-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>animation-fill-mode</h3>
+                <p>Keeps the ending style.</p>
+                <pre><code>.box {
+    animation: fade 2s;
+    animation-fill-mode: forwards;
+}</code></pre>
+                <div class="preview fill-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>animation-play-state</h3>
+                <p>Pauses or plays an animation.</p>
+                <pre><code>.box {
+    animation: fade 2s infinite;
+    animation-play-state: paused;
+}
+
+.box:hover {
+    animation-play-state: running;
+}</code></pre>
+                <div class="preview play-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+            <div class="example-code-card">
+                <h3>animation</h3>
+                <p>Combines animation settings.</p>
+                <pre><code>.box {
+    animation: fade 2s ease infinite;
+}</code></pre>
+                <div class="preview animation-example">
+                    <div class="original">Original</div>
+                    <div class="modified">Modified</div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
+
