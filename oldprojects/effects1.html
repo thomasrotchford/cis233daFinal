@@ -2,50 +2,54 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Thomas Rotchford">
     <meta name="description" content="Lesson 7 CSS transformation cheatsheet">
     <meta name="keywords" content="Lesson 7, cheatsheet">
     <link rel="stylesheet" href="../css/styles.css">
     <title>Lesson 7 Transformation Cheatsheet</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 
 <body>
 
-    <header>
+    <div class="homepage-layout">
+        <section class="site-navigation">
+            <nav aria-label="Site Navigation">
+                <a href="../index.html">
+                    <span class="material-icons" aria-hidden="true">home</span>
+                    Home
+                </a>
+
+                <a href="../about.html">
+                    <span class="material-icons" aria-hidden="true">info</span>
+                    About
+                </a>
+
+                <a href="../projectsnav.html">
+                    <span class="material-icons" aria-hidden="true">folder</span>
+                    Projects
+                </a>
+
+                <a href="../patternsnav.html">
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
+                    Patterns
+                </a>
+            </nav>
+        </section>
+
+        <div class="page-content">
+<header>
         <h1>Lesson 7 Project</h1>
 
-        <nav>
-            <ul>
-                <li>
-                    <a href="index.html">Home</a>
-                    <ul>
-                        <li><a href="index.html#what-i-learned">My Reflections</a></li>
-                        <li><a href="index.html#looking-ahead">My Next Steps</a></li>
-                    </ul>
-                </li>
-
-                <li class="active">
-                    <a href="transformations-cheatsheet.html" aria-current="page">Cheatsheet</a>
-                    <ul>
-                        <li><a href="transformations-cheatsheet.html#terminology">Terminology</a></li>
-                        <li><a href="transformations-cheatsheet.html#transform-properties">Transform Properties</a></li>
-                        <li><a href="transformations-cheatsheet.html#transition-properties">Transition Properties</a></li>
-                        <li><a href="transformations-cheatsheet.html#animation-properties">Animation Properties</a></li>
-                    </ul>
-                </li>
-
-                <li>
-                    <a href="https://github.com/thomasrotchford/CIS233DA-lesson7">Practice Activities</a>
-                </li>
-            </ul>
-        </nav>
-
-        <p>Name: Thomas</p>
+<p>Name: Thomas</p>
         <p>GitHub Username: thomasrotchford</p>
         <p>Date: November 7, 2026</p>
     </header>
 
-    <main class="cheatsheet">
+    <main class="cheatsheet cheatsheet-box">
 
         <section>
             <h2 id="terminology">Terminology</h2>
@@ -408,6 +412,8 @@
         </section>
 
     </main>
+        </div>
+    </div>
 
 </body>
 </html>

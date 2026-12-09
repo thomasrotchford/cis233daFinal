@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="thomasrotchford">
     <meta name="description" content="thomasrotchford">
     <meta name="keywords" content="CSS, filters">
@@ -9,32 +10,40 @@
     <title>Graphic Effects Cheatsheet</title>
 
     <link rel="stylesheet" href="../css/styles.css">
-        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 
 <body>
 
+    <div class="homepage-layout">
+        <section class="site-navigation">
+            <nav aria-label="Site Navigation">
+                <a href="../index.html">
+                    <span class="material-icons" aria-hidden="true">home</span>
+                    Home
+                </a>
 
-    <section class="site-navigation">
-        <nav aria-label="Site Navigation">
-            <a href="index.html">
-                <span class="material-icons" aria-hidden="true">home</span>
-                Home
-            </a>
+                <a href="../about.html">
+                    <span class="material-icons" aria-hidden="true">info</span>
+                    About
+                </a>
 
-            <a href="graphical-cheatsheet.html">
-                <span class="material-icons" aria-hidden="true">assignment</span>
-                Cheatsheet
-            </a>
+                <a href="../projectsnav.html">
+                    <span class="material-icons" aria-hidden="true">folder</span>
+                    Projects
+                </a>
 
-            <a href="https://github.com/thomasrotchford/CIS233DA-lesson8">
-                <span class="material-icons" aria-hidden="true">code</span>
-                Practce Activities
-            </a>
-        </nav>
-    </section>
+                <a href="../patternsnav.html">
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
+                    Patterns
+                </a>
+            </nav>
+        </section>
 
-    <header>
+        <div class="page-content">
+<header>
         <h1>Lesson 8 Project</h1>
 
         <div class="student-info">
@@ -43,7 +52,7 @@
             <p>Date: 11/10/26</p>
         </div>
     </header>
-    <main>
+    <main class="cheatsheet-box">
         <section>
             <h1>Graphic Effects</h1>
 
@@ -348,6 +357,8 @@
 </section>
 
     </main>
+        </div>
+    </div>
 
 </body>
 </html>

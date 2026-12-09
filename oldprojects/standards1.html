@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="thomasrotchford">
     <meta name="description" content="Lesson 11 Topics">
     <meta name="keywords" content="HTML, CSS, Frameworks, Security, Privacy">
@@ -14,35 +15,42 @@
 
     <link rel="stylesheet" href="../css/styles.css">
 
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body>
 
-    <a class="skip-link" href="#main-content">Skip to Main Content</a>
+    <div class="homepage-layout">
+        <section class="site-navigation">
+            <nav aria-label="Site Navigation">
+                <a href="../index.html">
+                    <span class="material-icons" aria-hidden="true">home</span>
+                    Home
+                </a>
 
-    <section class="site-navigation">
-        <nav aria-label="Site Navigation">
-            <a href="index.html">
-                <span class="material-icons" aria-hidden="true">home</span>
-                Home
-            </a>
+                <a href="../about.html">
+                    <span class="material-icons" aria-hidden="true">info</span>
+                    About
+                </a>
 
-            <a href="topics.html">
-                <span class="material-icons" aria-hidden="true">assignment</span>
-                Topics
-            </a>
-            <a href="topics.html">
-                <span class="material-icons" aria-hidden="true">code</span>
-                Practice Activities
-            </a>
-        </nav>
-    </section>
+                <a href="../projectsnav.html">
+                    <span class="material-icons" aria-hidden="true">folder</span>
+                    Projects
+                </a>
 
-    <header>
+                <a href="../patternsnav.html">
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
+                    Patterns
+                </a>
+            </nav>
+        </section>
+
+        <div class="page-content">
+<header>
         <h1>Lesson 11 Project</h1>
     </header>
 
-<main id="main-content">
+<main id="main-content" class="cheatsheet-box">
 
         <section>
             <h2>Frameworks</h2>
@@ -310,6 +318,8 @@
             <p>Date: 12/3/26</p>
         </div>
     </footer>
+        </div>
+    </div>
 
 </body>
 </html>

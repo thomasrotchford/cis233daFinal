@@ -2,17 +2,48 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Flexbox cheatsheet">
     <meta name="keywords" content="CSS, Flexbox, cheatsheet">
     <link rel="stylesheet" href="../css/styles.css">
     <title>Flexbox Cheatsheet</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body>
-    <section>
+
+    <div class="homepage-layout">
+        <section class="site-navigation">
+            <nav aria-label="Site Navigation">
+                <a href="../index.html">
+                    <span class="material-icons" aria-hidden="true">home</span>
+                    Home
+                </a>
+
+                <a href="../about.html">
+                    <span class="material-icons" aria-hidden="true">info</span>
+                    About
+                </a>
+
+                <a href="../projectsnav.html">
+                    <span class="material-icons" aria-hidden="true">folder</span>
+                    Projects
+                </a>
+
+                <a href="../patternsnav.html">
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
+                    Patterns
+                </a>
+            </nav>
+        </section>
+
+        <div class="page-content">
+<section>
         <h1>Flexbox Cheatsheet</h1>
     </section>
 
-    <main>
+    <main class="cheatsheet-box">
         <h2>Terminology</h2>
          <dl>
             <div class="term-group">
@@ -175,5 +206,8 @@
             </div>
         </section>
     </main>
+        </div>
+    </div>
+
 </body>
 </html>

@@ -3,26 +3,50 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Thomas Rotchford">
     <meta name="description" content="CSS Grid Cheatsheet">
     <meta name="keywords" content="CSS, Grid, Cheat,Sheet">
     <link rel="stylesheet" href="../css/styles.css">
     <title>CSS Grid Cheatsheet</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 
 <body>
 
-    <header>
+    <div class="homepage-layout">
+        <section class="site-navigation">
+            <nav aria-label="Site Navigation">
+                <a href="../index.html">
+                    <span class="material-icons" aria-hidden="true">home</span>
+                    Home
+                </a>
+
+                <a href="../about.html">
+                    <span class="material-icons" aria-hidden="true">info</span>
+                    About
+                </a>
+
+                <a href="../projectsnav.html">
+                    <span class="material-icons" aria-hidden="true">folder</span>
+                    Projects
+                </a>
+
+                <a href="../patternsnav.html">
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
+                    Patterns
+                </a>
+            </nav>
+        </section>
+
+        <div class="page-content">
+<header>
         <h1>Lesson 4 Project</h1>
     </header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="grid-cheatsheet.html">Cheatsheet</a>
-        <a href="https://github.com/thomasrotchford/CIS233DA-Project3">Practice
-    </nav>
-
-    <main>
+<main class="cheatsheet-box">
 
         <h2>Terminology</h2>
 
@@ -357,6 +381,8 @@
         <p>GitHub Username: thomasrotchford</p>
         <p>Date: October 16, 2026</p>
     </footer>
+        </div>
+    </div>
 
 </body>
 </html>

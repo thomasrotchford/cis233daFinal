@@ -3,29 +3,50 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Thomas Rotchford">
     <meta name="description" content="Common CSS user interace properties and examples.">
     <meta name="keywords" content="HTML, CSS, WebDev">
     <link rel="stylesheet" href="../css/styles.css">
     <title>CSS UI | HTML &amp; CSS Quick Reference</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 
 <body>
 
-    <header>
+    <div class="homepage-layout">
+        <section class="site-navigation">
+            <nav aria-label="Site Navigation">
+                <a href="../index.html">
+                    <span class="material-icons" aria-hidden="true">home</span>
+                    Home
+                </a>
+
+                <a href="../about.html">
+                    <span class="material-icons" aria-hidden="true">info</span>
+                    About
+                </a>
+
+                <a href="../projectsnav.html">
+                    <span class="material-icons" aria-hidden="true">folder</span>
+                    Projects
+                </a>
+
+                <a href="../patternsnav.html">
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
+                    Patterns
+                </a>
+            </nav>
+        </section>
+
+        <div class="page-content">
+<header>
         <h1>HTML &amp; CSS Quick Reference</h1>
     </header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="ref.html">HTML Tags</a>
-        <a href="css-box-model.html">Box Model</a>
-        <a href="css-ui.html">CSS UI</a>
-        <a href="css-at-rules.html">At-Rules</a>
-        <a href="request.html">Suggest a Topic</a>
-    </nav>
-
-    <main>
+<main class="cheatsheet-box">
         <h2>CSS UI Properties</h2>
         <p>Simple styles for text, color, lists, and visual effects</p>
         <table>
@@ -86,6 +107,8 @@
         <p>GitHub: thomasrotchford</p>
         <p>Date: October 31, 2026</p>
     </footer>
+        </div>
+    </div>
 
 </body>
 </html>

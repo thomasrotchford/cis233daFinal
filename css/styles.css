@@ -140,3 +140,33 @@ footer {
         max-width: 100%;
     }
 }
+/* Cheatsheet Content Boxes */
+
+.page-content {
+    flex: 1;
+    min-width: 0;
+    padding: 1rem;
+}
+
+.cheatsheet-box {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 0 1rem 0;
+    padding: 1rem;
+    background-color: #ffff00;
+    color: #008000;
+}
+
+.cheatsheet-box h1,
+.cheatsheet-box h2,
+.cheatsheet-box h3 {
+    margin-top: 0;
+}
+
+.cheatsheet-box a {
+    color: #008000;
+}
+
+.cheatsheet-box ul {
+    padding-right: 1rem;
+}
