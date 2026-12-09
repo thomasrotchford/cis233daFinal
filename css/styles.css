@@ -12,23 +12,7 @@ body {
 }
 
 
-/* Skip Link */
-
-.skip-link {
-    position: absolute;
-    left: -9999px;
-    background-color: #ffff00;
-    color: #008000;
-    padding: 0.5rem;
-}
-
-.skip-link:focus {
-    left: 1rem;
-    top: 1rem;
-}
-
-
-/* Homepage Layout */
+/* Main Layout */
 
 .homepage-layout {
     display: flex;
@@ -54,7 +38,7 @@ body {
 }
 
 .site-navigation a {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     gap: 0.5rem;
     padding: 0.25rem;
@@ -66,6 +50,10 @@ body {
 .site-navigation a:focus {
     background-color: #0000ff;
     color: #ffff00;
+}
+
+.material-icons {
+    font-size: 1.25rem;
 }
 
 
@@ -95,22 +83,25 @@ h3 {
 }
 
 
-/* Cheatsheet Content */
+/* Project and Pattern Links */
 
-.cheatsheet-box {
-    width: fit-content;
-    max-width: calc(100% - 2rem);
-    background-color: #ffff00;
-    padding: 1rem;
-    margin: 1rem;
+.page-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
 }
 
-.cheatsheet-section {
-    width: fit-content;
-    max-width: 100%;
-    background-color: #0080ff;
-    padding: 0.75rem;
-    margin-bottom: 1rem;
+.page-links a {
+    color: #008000;
+    text-decoration: none;
+    padding: 0.25rem;
+}
+
+.page-links a:hover,
+.page-links a:focus {
+    background-color: #0000ff;
+    color: #ffff00;
 }
 
 
@@ -141,15 +132,11 @@ footer {
 
     .welcome-message {
         min-height: auto;
-        padding: 1rem;
         justify-content: flex-start;
+        padding: 1rem;
     }
 
     .welcome-message section {
         max-width: 100%;
-    }
-
-    .cheatsheet-box {
-        margin: 1rem;
     }
 }

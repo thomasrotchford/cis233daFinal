@@ -16,77 +16,7 @@
     <link rel="stylesheet" href="css/styles.css">
 
     <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
-
-    <style>
-        body {
-            background-color: #3366cc;
-            color: green;
-            font-family: "Comic Neue", Arial, sans-serif;
-        }
-
-        .homepage-layout {
-            display: flex;
-            min-height: 80vh;
-            gap: 2rem;
-        }
-
-        .site-navigation {
-            width: 220px;
-            padding: 2rem 1rem;
-            background-color: #ffd966;
-        }
-
-        .site-navigation nav {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        .site-navigation a {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: green;
-        }
-
-        .site-navigation a:hover,
-        .site-navigation a:focus {
-            background-color: #3366cc;
-        }
-
-        .welcome-message {
-            display: flex;
-            flex: 1;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem;
-            text-align: center;
-        }
-
-        .welcome-message section {
-            max-width: 650px;
-            padding: 2rem;
-            background-color: #ffd966;
-        }
-
-        footer {
-            background-color: #ffd966;
-        }
-
-        @media (max-width: 700px) {
-            .homepage-layout {
-                flex-direction: column;
-            }
-
-            .site-navigation {
-                width: auto;
-            }
-
-            .site-navigation nav {
-                align-items: center;
-            }
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body>
 
@@ -94,22 +24,22 @@
         <section class="site-navigation">
             <nav aria-label="Site Navigation">
                 <a href="index.html">
-                    <span aria-hidden="true">⌂</span>
+                    <span class="material-icons" aria-hidden="true">home</span>
                     Home
                 </a>
 
                 <a href="about.html">
-                    <span aria-hidden="true">●</span>
+                    <span class="material-icons" aria-hidden="true">info</span>
                     About
                 </a>
 
                 <a href="projectsnav.html">
-                    <span aria-hidden="true">■</span>
+                    <span class="material-icons" aria-hidden="true">folder</span>
                     Projects
                 </a>
 
                 <a href="patternsnav.html">
-                    <span aria-hidden="true">◆</span>
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
                     Patterns
                 </a>
             </nav>
