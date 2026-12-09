@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="thomasrotchford">
+    <meta name="description" content="Basic media patterns">
+    <meta name="keywords" content="HTML, CSS, CIS233DA, Patterns, Webdev">
+    <title>Media</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="homepage-layout">
+        <section class="site-navigation" aria-label="Site Navigation">
+            <nav aria-label="Site Navigation">
+                <a href="../index.html">
+                    <span class="material-icons" aria-hidden="true">home</span>
+                    Home
+                </a>
+                <a href="../about.html">
+                    <span class="material-icons" aria-hidden="true">info</span>
+                    About
+                </a>
+                <a href="../projectsnav.html">
+                    <span class="material-icons" aria-hidden="true">folder</span>
+                    Projects
+                </a>
+                <a href="../patternsnav.html">
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
+                    Patterns
+                </a>
+            </nav>
+        </section>
+
+        <div class="page-content">
+            <header class="cheatsheet-box">
+                <h1>Media</h1>
+            </header>
+
+            <main id="main-content">
+                <section class="cheatsheet-box">
+                    <h2>Image with Caption</h2>
+                    <figure>
+                        <img src="../images/creativity.png" alt="Eyes" width="200">
+                        <figcaption>Eyes - <cite><a href="../images/creativity.png">Tom's Pages image</a></cite></figcaption>
+                    </figure>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Code Block</h2>
+                    <pre><code>body {
+    color: green;
+}</code></pre>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Pictures Widget</h2>
+                    <picture>
+                        <source media="(max-width: 700px)" srcset="../images/creativity.png">
+                        <img src="../images/bathy.png" alt="Example image that changes with screen size" width="250">
+                    </picture>
+                    <p>Changes the image based on screen width.</p>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Video Player</h2>
+                    <video controls width="320">
+                        <source src="example.mp4" type="video/mp4">
+                    </video>
+                    <p><a href="#video-transcript">Video Transcript</a></p>
+                    <p id="video-transcript">no spoken words</p>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Audio Player</h2>
+                    <audio controls>
+                        <source src="example.mp3" type="audio/mpeg">
+                    </audio>
+                    <p><a href="#audio-transcript">Audio Transcript</a></p>
+                    <p id="audio-transcript">audio and stuff</p>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Device Iframe</h2>
+                    <iframe src="../about.html" title="Mobile view of About page" width="320" height="450"></iframe>
+                </section>
+            </main>
+
+            <footer>
+                <div class="student-info">
+                    <p>Name: Thomas Rotchford</p>
+                    <p>GitHub Username: thomasrotchford</p>
+                    <p>Date: 12/9/26</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+
+</html>

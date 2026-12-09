@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="thomasrotchford">
+    <meta name="description" content="Basic widgets patterns">
+    <meta name="keywords" content="HTML, CSS, CIS233DA, Patterns, Webdev">
+    <title>Widgets</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+</head>
+
+<body>
+    <div class="homepage-layout">
+        <section class="site-navigation" aria-label="Site Navigation">
+            <nav aria-label="Site Navigation">
+                <a href="../index.html">
+                    <span class="material-icons" aria-hidden="true">home</span>
+                    Home
+                </a>
+                <a href="../about.html">
+                    <span class="material-icons" aria-hidden="true">info</span>
+                    About
+                </a>
+                <a href="../projectsnav.html">
+                    <span class="material-icons" aria-hidden="true">folder</span>
+                    Projects
+                </a>
+                <a href="../patternsnav.html">
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
+                    Patterns
+                </a>
+            </nav>
+        </section>
+
+        <div class="page-content">
+            <header class="cheatsheet-box">
+                <h1>Widgets</h1>
+            </header>
+
+            <main id="main-content">
+                <section class="cheatsheet-box">
+                    <h2>Search Widget</h2>
+                    <form action="https://www.google.com/search" method="get">
+                        <label for="search">Search:</label>
+                        <input type="search" name="q" id="search" required>
+                        <button type="submit">Search</button>
+                    </form>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Site Login Widget</h2>
+                    <form>
+                        <p>
+                            <label for="username">Username:</label>
+                            <input type="text" id="username">
+                        </p>
+                        <p>
+                            <label for="password">Password:</label>
+                            <input type="password" id="password">
+                        </p>
+                        <button type="button">Login</button>
+                    </form>
+                    <p>Example login form</p>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Social Media Widget</h2>
+                    <a href="https://github.com/thomasrotchford">GitHub</a>
+                    <a href="https://www.reddit.com/">Reddit</a>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Newsletter Signup Widget</h2>
+                    <form>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email">
+                        <button type="button">Sign Up</button>
+                    </form>
+                    <p>Example signup form</p>
+                </section>
+
+                <aside class="cheatsheet-box">
+                    <h2>Ad Widget</h2>
+                    <p>Advertisement</p>
+                    <p>Learn HTML and CSS for free</p>
+                    <a href="https://developer.mozilla.org/">Visit MDN</a>
+                </aside>
+            </main>
+
+            <footer>
+                <div class="student-info">
+                    <p>Name: Thomas Rotchford</p>
+                    <p>GitHub Username: thomasrotchford</p>
+                    <p>Date: 12/9/26</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+
+</html>

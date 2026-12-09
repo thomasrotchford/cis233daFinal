@@ -175,3 +175,73 @@ footer {
 .cheatsheet-box ul {
     padding-right: 1rem;
 }
+/* Menus */
+
+.horizontal-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.tab-menu label {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid #008000;
+    cursor: pointer;
+}
+
+.tab-menu input {
+    position: absolute;
+    opacity: 0;
+}
+
+.tab-menu input:checked + label {
+    background-color: #0000ff;
+    color: #ffff00;
+}
+
+.tab-menu input:focus + label {
+    outline: 2px solid #008000;
+}
+
+#html-tab,
+#css-tab {
+    display: none;
+}
+
+#tab1:checked ~ #html-tab,
+#tab2:checked ~ #css-tab {
+    display: block;
+}
+
+/* Widgets */
+
+input {
+    max-width: 100%;
+}
+
+/* Media */
+
+figure {
+    margin: 0;
+}
+
+img,
+video,
+audio,
+iframe {
+    max-width: 100%;
+}
+
+iframe {
+    border: 5px solid #008000;
+}
+
+/* Cards */
+
+.card {
+    border: 1px solid #008000;
+    padding: 1rem;
+    width: 250px;
+    max-width: 100%;
+}

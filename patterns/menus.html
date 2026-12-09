@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="thomasrotchford">
+    <meta name="description" content="Basic menus patterns">
+    <meta name="keywords" content="HTML, CSS, CIS233DA, Patterns, Webdev">
+    <title>Menus</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+   
+</head>
+
+<body>
+    <div class="homepage-layout">
+        <section class="site-navigation" aria-label="Site Navigation">
+            <nav aria-label="Site Navigation">
+                <a href="../index.html">
+                    <span class="material-icons" aria-hidden="true">home</span>
+                    Home
+                </a>
+                <a href="../about.html">
+                    <span class="material-icons" aria-hidden="true">info</span>
+                    About
+                </a>
+                <a href="../projectsnav.html">
+                    <span class="material-icons" aria-hidden="true">folder</span>
+                    Projects
+                </a>
+                <a href="../patternsnav.html">
+                    <span class="material-icons" aria-hidden="true">dashboard</span>
+                    Patterns
+                </a>
+            </nav>
+        </section>
+
+        <div class="page-content">
+            <header class="cheatsheet-box">
+                <h1>Menus</h1>
+            </header>
+
+            <main id="main-content">
+                <section class="cheatsheet-box">
+                    <h2>Horizontal Menu</h2>
+                    <nav class="horizontal-menu" aria-label="Horizontal Menu">
+                        <a href="../index.html">Home</a>
+                        <a href="../about.html">About</a>
+                        <a href="../projectsnav.html">Projects</a>
+                    </nav>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Vertical Menu</h2>
+                    <nav class="page-links" aria-label="Vertical Menu">
+                        <a href="../index.html">Home</a>
+                        <a href="../about.html">About</a>
+                        <a href="../projectsnav.html">Projects</a>
+                    </nav>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Mobile Menu</h2>
+                    <details>
+                        <summary>Menu</summary>
+                        <nav class="page-links" aria-label="Mobile Menu">
+                            <a href="../index.html">Home</a>
+                            <a href="../about.html">About</a>
+                            <a href="../projectsnav.html">Projects</a>
+                        </nav>
+                    </details>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Tab Menu</h2>
+                    <div class="tab-menu">
+                        <input type="radio" name="tabs" id="tab1" checked>
+                        <label for="tab1">HTML</label>
+                        <input type="radio" name="tabs" id="tab2">
+                        <label for="tab2">CSS</label>
+                        <p id="html-tab">HTML is used for page structure.</p>
+                        <p id="css-tab">CSS is used for styling the page.</p>
+                    </div>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Breadcrumb Menu</h2>
+                    <nav aria-label="Breadcrumb Menu">
+                        <a href="../index.html">Home</a> &gt;
+                        <a href="../patternsnav.html">Patterns</a> &gt;
+                        <span aria-current="page">Menus</span>
+                    </nav>
+                </section>
+
+                <section class="cheatsheet-box">
+                    <h2>Menu with Sub-menus</h2>
+                    <nav aria-label="Menu with Sub-menus">
+                        <ul>
+                            <li><a href="../index.html">Home</a></li>
+                            <li>
+                                <details>
+                                    <summary>Patterns</summary>
+                                    <ul>
+                                        <li><a href="menus.html">Menus</a></li>
+                                        <li><a href="widgets.html">Widgets</a></li>
+                                        <li><a href="media.html">Media</a></li>
+                                        <li><a href="cards.html">Cards</a></li>
+                                    </ul>
+                                </details>
+                            </li>
+                        </ul>
+                    </nav>
+                </section>
+            </main>
+
+            <footer>
+                <div class="student-info">
+                    <p>Name: Thomas Rotchford</p>
+                    <p>GitHub Username: thomasrotchford</p>
+                    <p>Date: 12/9/26</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+
+</html>
